@@ -1,0 +1,128 @@
+<div class="container-fluid p-0 video-background my-2">
+  <video autoplay muted loop playsinline>
+    <source src="Video/bikevide.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="overlay-content d-flex flex-column justify-content-center align-items-center text-center px-3">
+    <h1 class="text-warning fw-bold display-5">SuperBike Search Engine</h1>
+
+    <div class="search-box w-100 mt-4 d-flex flex-column flex-md-row justify-content-center align-items-center gap-2">
+      <input type="text"
+             class="form-control w-100 w-md-auto"
+             placeholder="Search Super Bikes..."
+             style="max-width: 450px; padding: 14px; border-radius: 8px;"
+             [(ngModel)]="searchTerm" 
+             maxlength="20"
+             (keyup.enter)="searchBike()"/>
+
+      <button (click)="searchBike()"
+              class="btn btn-primary px-4 py-2">
+        🔎 Search
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="container mt-4">
+  <h2 class="mb-4 fw-bold">Filter Bikes</h2>
+  
+  <!-- Filter Card -->
+  <div class="card mb-4 shadow-sm">
+    <div class="card-body">
+      <div class="row g-3 align-items-end">
+        <!-- Model Filter -->
+        <div class="col-md-3">
+          <label class="form-label">Model</label>
+          <select class="form-select" [(ngModel)]="model" >
+            <option value="">All Models</option>
+            <option *ngFor="let m of modelList" [value]="m">{{ m }}</option>
+          </select>
+        </div>
+
+        <!-- Price Range Filter -->
+      
+<div class="col-md-3">
+          <label class="form-label">Price Range</label>
+        <select class="form-select" [(ngModel)]="selectedPriceRange">
+  <option [ngValue]="undefined">All Prices</option>
+  <option *ngFor="let range of priceRanges" [ngValue]="range">
+    ₹{{ range.minPrice }} 
+    <ng-container *ngIf="range.maxPrice !== null">- ₹{{ range.maxPrice }}</ng-container> 
+    <ng-container *ngIf="range.maxPrice === null">And Above</ng-container>
+  </option>
+</select>
+</div>
+
+        <!-- Year Filter -->
+        <div class="col-md-3">
+          <label class="form-label">Year</label>
+          <select class="form-select" [(ngModel)]="year">
+            <option [ngValue]="undefined" >All Years</option>
+            <option *ngFor="let year of yearList" [value]="year">{{ year }}</option>
+            
+          </select>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="col-md-3 d-flex gap-2">
+          <button class="btn btn-primary flex-grow-1" (click)="loadBikes()">
+            Apply Filters
+          </button>
+          <button class="btn btn-outline-secondary" (click)="resetFilters()">
+            Clear
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading Indicator -->
+ 
+  <!-- No Results Message -->
+  <div *ngIf="!isLoading && bikes().length === 0" class="alert alert-warning text-center">
+    No bikes found matching your criteria
+  </div>
+
+  <!-- Bike Cards -->
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let bike of bikes()">
+      <div class="card h-100 shadow-sm" style="height: 50px;">
+        <img *ngIf="bike.imageBase64" [src]="'data:image/png;base64,' + bike.imageBase64" class="card-img-top" />
+        <div class="card-body">
+          <h5 class="card-title">{{ bike.bikeName }}</h5>
+          <p class="card-text">Model: {{ bike.model }}</p>
+          <p class="card-text">Brand: {{ bike.brand }}</p>
+          <p class="card-text">Price: ₹{{ bike.price }}</p>
+          <p class="card-text">Year: {{ bike.year }}</p>
+          <button class="btn btn-primary" (click)="viewBikeDetails(bike.bikeId)">View Details</button>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Pagination -->
+ 
+  <nav class="mt-4">
+  <ul class="pagination justify-content-center">
+    <li class="page-item" [class.disabled]="pageNumber === 1">
+      <a class="page-link" (click)="prevPage()">Previous</a>
+    </li>
+
+    <li *ngFor="let page of totalPages" 
+        class="page-item" 
+        [class.active]="page === pageNumber">
+      <a class="page-link" (click)="changePage(page)">{{ page }}</a>
+    </li>
+
+    <li class="page-item" [class.disabled]="!hasNextPage">
+      <a class="page-link" (click)="nextPage()">Next</a>
+    </li>
+  </ul>
+</nav>
+
+</div>
+
+<app-brand></app-brand>
+<app-trending-bike></app-trending-bike>
+<app-footer></app-footer>

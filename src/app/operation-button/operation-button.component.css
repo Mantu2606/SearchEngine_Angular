@@ -1,0 +1,60 @@
+.bike-table-container {
+ width: 1000px;
+  margin: auto;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.table th, .table td {
+  vertical-align: middle;
+  font-size: 0.95rem;
+}
+
+input.form-control-sm {
+  font-size: 0.9rem;
+  padding: 0.35rem;
+}
+
+.btn-sm {
+  font-size: 0.8rem;
+  padding: 4px 10px;
+}
+
+@media (max-width: 768px) {
+  .bike-table-container {
+    padding: 15px;
+  }
+
+  .table {
+    font-size: 0.85rem;
+  }
+
+  .form-control-sm {
+    font-size: 0.8rem;
+  }
+
+  .btn {
+    width: 100%;
+    margin-top: 5px;
+  }
+}
+.AddBikesButton {
+  margin-left: 85%;
+  background-color: red; 
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  
+}
+.AddBikesButton:hover {
+  background-color: #218838;
+  transform: translateY(-1px);
+}
+

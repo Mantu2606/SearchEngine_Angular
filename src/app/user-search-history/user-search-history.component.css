@@ -1,0 +1,79 @@
+/* Background for the whole section */
+:host {
+  display: block;
+  padding: 30px;
+  background: linear-gradient(to right, #e3f2fd, #f1f8ff); /* soft blue gradient */
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+/* Table styling */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Header row */
+.table thead {
+  background-color: yellow;
+  color: black;
+}
+
+.table thead th {
+  padding: 15px;
+  text-align: left;
+  font-size: 16px;
+}
+
+/* Data rows */
+.table tbody tr {
+  transition: background 0.3s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f9ff;
+}
+
+/* Cells */
+.table tbody td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+  color: #444;
+}
+button {
+  background-color: aquamarine;
+  border-radius: 10%;
+}
+
+.HistoryHome {
+ /* position: fixed;  */
+ width: 100px;
+  top: 110px;
+  right: 20px;
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 8px 17px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.loginHome:hover {
+  background-color: #0056b3;
+}

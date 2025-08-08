@@ -1,0 +1,122 @@
+/* Base Styles */
+body {
+  background-image: url('https://images.unsplash.com/photo-1617719445910-effa370eea18?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmlrZSUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Profile Container */
+.profile-container {
+  max-width: 400px;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Profile Image */
+.profile-img {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 100px;
+  width: 100%;
+  height: auto;
+}
+
+/* Details Layout */
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+/* Labels and Values */
+.detail-label {
+  font-weight: 600;
+  color: #555;
+  margin-right: 10px;
+}
+
+.detail-value {
+  color: #222;
+  word-break: break-word;
+  max-width: 60%;
+}
+
+/* Status Styles */
+.status.active {
+  color: green;
+  font-weight: bold;
+}
+
+.status.inactive {
+  color: red;
+  font-weight: bold;
+}
+
+/* Buttons */
+button.logout,
+button[routerLink],
+.btn {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin-top: 15px;
+  background-color: #007bff;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button.logout:hover,
+button[routerLink]:hover,
+.btn:hover {
+  background-color: green;
+}
+
+/* Loading Message */
+.loading {
+  text-align: center;
+  font-size: 18px;
+  padding: 30px;
+  color: #888;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 600px) {
+  .detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .detail-label {
+    margin-bottom: 4px;
+  }
+
+  .detail-value {
+    max-width: 100%;
+  }
+
+  button.logout,
+  button[routerLink] {
+    font-size: 14px;
+  }
+}

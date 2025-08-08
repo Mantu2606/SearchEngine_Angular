@@ -1,0 +1,121 @@
+/* Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('https://images.unsplash.com/photo-1617719445910-effa370eea18?fm=jpg&q=60&w=3000');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: fixed;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  /* flex-direction: column; */
+}
+
+/* Home Button */
+.singupHome {
+  position: absolute;
+  top: 30px;
+  right: 20px;
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 8px 17px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+  margin-top: 66px;
+  
+}
+
+.singupHome:hover {
+  background-color: #0056b3;
+}
+
+/* Signup Form Container */
+.signup-container {
+  width: 90%;
+  max-width: 400px;
+  padding: 25px;
+  border: 2px solid black;
+  border-radius: 20px;
+  background-color: beige;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  margin-left: 40%;
+  text-align: left;
+
+ 
+}
+
+.signup-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Form Inputs */
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Submit Button */
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+/* Error Text */
+.error, .text-danger {
+  color: red;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* Responsive Tweaks */
+@media screen and (max-width:800px ) {
+  .signup-container {
+    padding: 20px;
+    border-radius: 15px;
+    background-color: aquamarine;
+    margin-left: 20%;
+   
+  }
+
+  .singupHome {
+    top: 10px;
+    right: 10px;
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+}
+

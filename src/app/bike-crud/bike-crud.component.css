@@ -1,0 +1,119 @@
+
+.bike-form {
+  max-width: 550px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #ffffff, #e6e6e6);
+  box-shadow: 12px 12px 24px #d1d1d1,
+              -12px -12px 24px #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.3s ease-in-out;
+  
+}
+
+.bike-form input[type="text"],
+.bike-form input[type="number"],
+.bike-form input[type="file"] {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #f0f0f0;
+  box-shadow: inset 3px 3px 6px #d0d0d0,
+              inset -3px -3px 6px #ffffff;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.bike-form input:focus {
+  outline: none;
+  background: #e8f0ff;
+  box-shadow: 0 0 0 2px #007bff;
+}
+
+.bike-form button[type="submit"] {
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 5px 5px 15px #c0c0c0,
+              -5px -5px 15px #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bike-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 4px 4px 20px #a0a0a0,
+              -4px -4px 20px #ffffff;
+  background-color: #0056b3;
+}
+
+.resetbtn {
+  background-color: #dc3545;      /* Bootstrap danger red */
+  color: white;
+  border: none;
+  padding: 7px 22px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 9px;
+  margin-right: 20px;
+}
+
+.resetbtn:hover {
+  background-color: #c82333;
+  transform: scale(1.03);
+}
+
+.resetbtn:active {
+  transform: scale(0.98);
+  background-color: #bd2130;
+}
+
+
+.allbikes {
+  margin-left: 80%;
+  background-color: green; 
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 10px;
+
+}
+
+.previousbtn {
+  background-color: #6c757d;       /* Bootstrap secondary color */
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 55px;
+  margin-left: 1%;
+}
+
+.previousbtn:hover {
+  background-color: #5a6268;
+  transform: scale(1.03);
+}
+
+.previousbtn:active {
+  background-color: #545b62;
+  transform: scale(0.97);
+}
